@@ -1,0 +1,102 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4fd1c5, #63b3ed);
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.main {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card.full {
+    width: 700px;
+    margin: 20px auto;
+}
+
+label {
+    font-size: 14px;
+    margin-top: 10px;
+    display: block;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+textarea {
+    resize: none;
+    height: 60px;
+}
+
+button {
+    margin-top: 12px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    background: #38b2ac;
+    color: white;
+    cursor: pointer;
+}
+
+.top-btns {
+    display: flex;
+    gap: 10px;
+}
+
+.top-btns button {
+    width: 50%;
+}
+
+.event {
+    background: #edf2f7;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.event small {
+    color: gray;
+}
+
+.event button {
+    background: red;
+    margin-top: 5px;
+}
+
+.empty {
+    color: gray;
+    margin-top: 20px;
+}
+
+.demo {
+    display: flex;
+    gap: 10px;
+}
+
+.demoBtn {
+    width: auto;
+    padding: 8px 15px;
+    background: #4299e1;
+}
